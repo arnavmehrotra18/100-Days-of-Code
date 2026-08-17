@@ -31,3 +31,12 @@ A log of daily algorithms, architecture concepts, code refactoring, and engineer
 
 ---
 
+## Day 04: Unit Testing & Boundary Analysis with Pytest
+**Date:** August 17, 2026 (2026-08-17T18:01:21+05:30)
+
+- Created test fixtures covering leap years, DST shifts, and timezone offsets.
+- Verified ISO 8601 formatting and UTC normalization for GitHub heatmap alignment.
+- Achieved 98% branch coverage on the date transformation module.
+
+---
+
