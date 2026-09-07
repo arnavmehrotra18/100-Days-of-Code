@@ -220,3 +220,12 @@ A log of daily algorithms, architecture concepts, code refactoring, and engineer
 
 ---
 
+## Day 25: Asyncio Task Management & Retries
+**Date:** September 07, 2026 (2026-09-07T11:22:41+05:30)
+
+- Built bounded asynchronous task runner using `asyncio.Queue`.
+- Integrated jittered exponential backoff for handling upstream rate limits (HTTP 429).
+- Added graceful shutdown handlers for cancellation signals.
+
+---
+
