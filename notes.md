@@ -229,3 +229,12 @@ A log of daily algorithms, architecture concepts, code refactoring, and engineer
 
 ---
 
+## Day 26: MongoDB Indexing & Query Profiling
+**Date:** September 08, 2026 (2026-09-08T12:33:34+05:30)
+
+- Profiled slow queries using `explain('executionStats')`.
+- Replaced full collection scans with a compound index on `(github_username, github_repo)`.
+- Reduced execution time from 140ms to 2ms on lookups.
+
+---
+
